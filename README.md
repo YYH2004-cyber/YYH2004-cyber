@@ -1,17 +1,18 @@
 <div align="center">
 
-<!-- 顶部横幅：仓库内的 SVG（assets/banner.svg），右侧是「图像 patch ↔ 文本」的跨模态对齐示意 -->
-<img width="100%" alt="YYH2004-cyber — Multimodal Retrieval · RAG · Agent · Henan Polytechnic University, School of Software" src="./assets/banner.svg">
+<!-- 顶部横幅：仓库内的 SVG（assets/banner.svg），右侧是「去雾前 / 去雾后」的对比示意。
+     横幅里的文字直接改那个 SVG 里的 <text> 即可；整张图的生成脚本在仓库之外（本机 profile-tools/make_banner.py） -->
+<img width="100%" alt="YYH2004-cyber — 图像去雾 · 河南理工大学软件学院 图像去雾跟暗光增强组" src="./assets/banner.svg">
 
 <!-- 动态打字，英文 / 中文各一行。URL 里 %3B 是句子分隔符「;」，句子原文见各行注释。
      文字颜色 #3C73E9 / #9656EA 是刻意选的中间色：在深色主题（#0d1117）和浅色主题（#ffffff）背景上
      对比度都约为 4.3:1。不要改成 <picture> 按系统外观切换颜色——GitHub 页面主题是用户的独立设置，
      和操作系统的深浅外观经常不一致，切错之后文字会看不清 -->
-<!-- EN: Multimodal Retrieval · RAG · Agent ; CLIP-based cross-modal search ; Local-first LLM applications ; From RAG pipelines to autonomous Agents -->
-<img height="40" alt="Multimodal Retrieval · RAG · Agent" src="https://readme-typing-svg.vercel.app/api?lines=Multimodal%20Retrieval%20%C2%B7%20RAG%20%C2%B7%20Agent%3BCLIP-based%20cross-modal%20search%3BLocal-first%20LLM%20applications%3BFrom%20RAG%20pipelines%20to%20autonomous%20Agents&color=3C73E9&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
+<!-- EN: Image Dehazing · Low-Light Enhancement ; Seeing through the haze ; Image Dehazing & Low-Light Enhancement Group ; Bringing clarity back to hazy images -->
+<img height="40" alt="图像去雾 · Image Dehazing" src="https://readme-typing-svg.vercel.app/api?lines=Image%20Dehazing%20%C2%B7%20Low-Light%20Enhancement%3BSeeing%20through%20the%20haze%3BImage%20Dehazing%20%26%20Low-Light%20Enhancement%20Group%3BBringing%20clarity%20back%20to%20hazy%20images&color=3C73E9&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
 
-<!-- ZH: 遥感图像 ↔ 文本跨模态检索 ; 完全离线的本地 RAG 问答助手 ; 从 RAG 流水线到自主决策的 Agent ; 多模态检索 · RAG · Agent -->
-<img height="40" alt="多模态检索 · RAG · Agent" src="https://readme-typing-svg.vercel.app/api?lines=%E9%81%A5%E6%84%9F%E5%9B%BE%E5%83%8F%20%E2%86%94%20%E6%96%87%E6%9C%AC%E8%B7%A8%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%3B%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E7%9A%84%E6%9C%AC%E5%9C%B0%20RAG%20%E9%97%AE%E7%AD%94%E5%8A%A9%E6%89%8B%3B%E4%BB%8E%20RAG%20%E6%B5%81%E6%B0%B4%E7%BA%BF%E5%88%B0%E8%87%AA%E4%B8%BB%E5%86%B3%E7%AD%96%E7%9A%84%20Agent%3B%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%20%C2%B7%20RAG%20%C2%B7%20Agent&color=9656EA&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
+<!-- ZH: 图像去雾 · 暗光增强 ; 方向：图像去雾 ; 图像去雾跟暗光增强组 ; 拨开迷雾，看清细节 -->
+<img height="40" alt="方向：图像去雾" src="https://readme-typing-svg.vercel.app/api?lines=%E5%9B%BE%E5%83%8F%E5%8E%BB%E9%9B%BE%20%C2%B7%20%E6%9A%97%E5%85%89%E5%A2%9E%E5%BC%BA%3B%E6%96%B9%E5%90%91%EF%BC%9A%E5%9B%BE%E5%83%8F%E5%8E%BB%E9%9B%BE%3B%E5%9B%BE%E5%83%8F%E5%8E%BB%E9%9B%BE%E8%B7%9F%E6%9A%97%E5%85%89%E5%A2%9E%E5%BC%BA%E7%BB%84%3B%E6%8B%A8%E5%BC%80%E8%BF%B7%E9%9B%BE%EF%BC%8C%E7%9C%8B%E6%B8%85%E7%BB%86%E8%8A%82&color=9656EA&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
 
 </div>
 
@@ -22,17 +23,15 @@
 <td width="50%" valign="top">
 
 - 🎓 **河南理工大学 · 软件学院**
-- 🔭 在做 **多模态检索**（CLIP + FAISS）和 **LLM 应用**（RAG / Agent）
-- 🌱 在学 检索增强生成、function calling、Agent 循环
-- 🛠️ 项目都按本地优先设计：本地模型 + 本地向量库
+- 🔭 **图像去雾跟暗光增强组** · 方向：**图像去雾**
+- 📦 开源项目：遥感图文检索、本地 RAG 问答、论文格式技能
 
 </td>
 <td width="50%" valign="top">
 
 - 🎓 **Henan Polytechnic University · School of Software**
-- 🔭 Working on **multimodal retrieval** (CLIP + FAISS) and **LLM apps** (RAG / Agent)
-- 🌱 Learning retrieval-augmented generation, function calling, agent loops
-- 🛠️ Local-first by design: local models with local vector stores
+- 🔭 **Image Dehazing & Low-Light Enhancement Group** · focus: **image dehazing**
+- 📦 Open-source projects: cross-modal retrieval, local RAG, and a thesis-format skill
 
 </td>
 </tr>

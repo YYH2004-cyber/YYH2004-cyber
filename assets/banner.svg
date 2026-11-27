@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" role="img" aria-label="YYH2004-cyber — Multimodal Retrieval · RAG · Agent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" role="img">
+  <title>YYH2004-cyber — Image Dehazing · Image Dehazing &amp; Low-Light Enhancement Group</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1a1b26"/>
@@ -21,10 +22,26 @@
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.3" cy="1.3" r="1.3" fill="#7aa2f7" opacity="0.15"/>
     </pattern>
+    <!-- 去雾后的天空：上深下浅 -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d59a1"/>
+      <stop offset="0.6" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#b4f9f8"/>
+    </linearGradient>
     <!-- 上圆角、下波浪的外轮廓，同时用于裁剪背景 -->
     <clipPath id="shape">
       <path d="M14 0 H866 Q880 0 880 14 V205 C843.33 230 806.67 230 770 205 C733.33 180 696.67 180 660 205 C623.33 230 586.67 230 550 205 C513.33 180 476.67 180 440 205 C403.33 230 366.67 230 330 205 C293.33 180 256.67 180 220 205 C183.33 230 146.67 230 110 205 C73.33 180 36.67 180 0 205 V14 Q0 0 14 0 Z"/>
     </clipPath>
+    <clipPath id="win-clip">
+      <rect x="520" y="44" width="300" height="128" rx="12"/>
+    </clipPath>
+    <clipPath id="haze-side">
+      <rect x="520" y="44" width="150" height="128"/>
+    </clipPath>
+    <!-- 把雾带的边缘模糊开；百分比是相对于雾带自身包围盒的 -->
+    <filter id="soft" x="-30%" y="-120%" width="160%" height="340%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
   </defs>
 
   <!-- 背景 -->
@@ -38,75 +55,87 @@
   <!-- 波浪下沿的渐变描边 -->
   <path d="M880 205 C843.33 230 806.67 230 770 205 C733.33 180 696.67 180 660 205 C623.33 230 586.67 230 550 205 C513.33 180 476.67 180 440 205 C403.33 230 366.67 230 330 205 C293.33 180 256.67 180 220 205 C183.33 230 146.67 230 110 205 C73.33 180 36.67 180 0 205" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round"/>
 
-  <!-- 左侧：三个点缀色点 + 标题 -->
+  <!-- 左侧：三个点缀色点 + 名字、方向、学校、小组 -->
   <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
-    <circle cx="56" cy="48" r="4.5" fill="#7aa2f7"/>
-    <circle cx="71" cy="48" r="4.5" fill="#bb9af7"/>
-    <circle cx="86" cy="48" r="4.5" fill="#7dcfff"/>
+    <circle cx="56" cy="36" r="4.5" fill="#7aa2f7"/>
+    <circle cx="71" cy="36" r="4.5" fill="#bb9af7"/>
+    <circle cx="86" cy="36" r="4.5" fill="#7dcfff"/>
 
-    <text x="52" y="100" font-size="33" font-weight="700" fill="#c0caf5" letter-spacing="0.2">Hi, I'm <tspan fill="url(#accent)">YYH2004-cyber</tspan></text>
-    <text x="52" y="134" font-size="18" fill="#7aa2f7" letter-spacing="0.6">Multimodal Retrieval · RAG · Agent</text>
-    <text x="52" y="162" font-size="14" fill="#a9b1d6" letter-spacing="0.2">Henan Polytechnic University · School of Software</text>
+    <text x="52" y="84" font-size="33" font-weight="700" fill="#c0caf5" letter-spacing="0.2">Hi, I'm <tspan fill="url(#accent)">YYH2004-cyber</tspan></text>
+    <text x="52" y="119" font-size="20" font-weight="600" fill="#7aa2f7" letter-spacing="0.4">Image Dehazing</text>
+    <text x="52" y="146" font-size="14" fill="#a9b1d6" letter-spacing="0.2">Henan Polytechnic University · School of Software</text>
+    <text x="52" y="167" font-size="14" fill="#a9b1d6" letter-spacing="0.2">Image Dehazing &amp; Low-Light Enhancement Group</text>
   </g>
 
-  <!-- 右侧：图像 patch 网格 ↔ 文本线条 的跨模态对齐示意 -->
-  <g>
-    <!-- 共享嵌入空间的中心环 -->
-    <circle cx="681" cy="106" r="21" fill="none" stroke="#bb9af7" stroke-opacity="0.22" stroke-width="1.5"/>
-    <g>
-      <circle cx="681" cy="106" r="21" fill="none" stroke="#bb9af7" stroke-opacity="0.8" stroke-width="1.5" stroke-dasharray="6 20" stroke-linecap="round"/>
-      <animateTransform attributeName="transform" type="rotate" from="0 681 106" to="360 681 106" dur="9s" repeatCount="indefinite"/>
+  <!-- 右侧：去雾前 / 去雾后 对比窗口 -->
+  <rect x="525" y="51" width="300" height="128" rx="12" fill="#0b0c12" opacity="0.45"/>
+  <g clip-path="url(#win-clip)">
+    <rect x="520" y="44" width="300" height="128" fill="url(#sky)"/>
+    <circle cx="762" cy="78" r="24" fill="#e0af68" opacity="0.22"/>
+    <circle cx="762" cy="78" r="13" fill="#e0af68"/>
+    <path d="M520 122 L566 93 L606 119 L650 88 L700 123 L746 105 L790 127 L820 115 V172 H520 Z" fill="#5b7fd6"/>
+    <path d="M520 141 L560 121 L610 143 L660 119 L710 147 L760 129 L820 147 V172 H520 Z" fill="#3b55a8"/>
+    <g fill="#1b1f33">
+    <rect x="534" y="120" width="22" height="52" rx="1"/>
+    <rect x="562" y="132" width="16" height="40" rx="1"/>
+    <rect x="584" y="110" width="26" height="62" rx="1"/>
+    <rect x="616" y="126" width="18" height="46" rx="1"/>
+    <rect x="640" y="100" width="24" height="72" rx="1"/>
+    <rect x="670" y="120" width="20" height="52" rx="1"/>
+    <rect x="696" y="108" width="26" height="64" rx="1"/>
+    <rect x="728" y="130" width="16" height="42" rx="1"/>
+    <rect x="750" y="114" width="24" height="58" rx="1"/>
+    <rect x="780" y="124" width="22" height="48" rx="1"/>
+    <rect x="806" y="138" width="14" height="34" rx="1"/>
     </g>
-    <circle cx="681" cy="106" r="3.2" fill="#e0af68"/>
+    <g fill="#e0af68" opacity="0.9">
+    <rect x="588" y="117" width="3" height="5"/>
+    <rect x="588" y="127" width="3" height="5"/>
+    <rect x="588" y="137" width="3" height="5"/>
+    <rect x="596" y="117" width="3" height="5"/>
+    <rect x="596" y="127" width="3" height="5"/>
+    <rect x="596" y="137" width="3" height="5"/>
+    <rect x="644" y="107" width="3" height="5"/>
+    <rect x="644" y="117" width="3" height="5"/>
+    <rect x="644" y="127" width="3" height="5"/>
+    <rect x="652" y="107" width="3" height="5"/>
+    <rect x="652" y="117" width="3" height="5"/>
+    <rect x="652" y="127" width="3" height="5"/>
+    <rect x="700" y="115" width="3" height="5"/>
+    <rect x="700" y="125" width="3" height="5"/>
+    <rect x="700" y="135" width="3" height="5"/>
+    <rect x="708" y="115" width="3" height="5"/>
+    <rect x="708" y="125" width="3" height="5"/>
+    <rect x="708" y="135" width="3" height="5"/>
+    <rect x="754" y="121" width="3" height="5"/>
+    <rect x="754" y="131" width="3" height="5"/>
+    <rect x="754" y="141" width="3" height="5"/>
+    <rect x="762" y="121" width="3" height="5"/>
+    <rect x="762" y="131" width="3" height="5"/>
+    <rect x="762" y="141" width="3" height="5"/>
+    </g>
+    <rect x="520" y="168" width="300" height="4" fill="#14172a"/>
+    <g clip-path="url(#haze-side)">
+    <rect x="520" y="44" width="150" height="128" fill="#d5deee" opacity="0.50"/>
+    <rect x="520" y="122" width="150" height="50" fill="#e8eef8" opacity="0.26"/>
+    <g fill="#ffffff" filter="url(#soft)">
+    <animateTransform attributeName="transform" type="translate" values="-14 0;14 0;-14 0" dur="11s" repeatCount="indefinite"/>
+    <ellipse cx="596" cy="72" rx="150" ry="20" opacity="0.42"/>
+    <ellipse cx="606" cy="108" rx="165" ry="24" opacity="0.48"/>
+    <ellipse cx="590" cy="142" rx="150" ry="22" opacity="0.54"/>
+    </g>
+    </g>
 
-    <!-- 图像 patch 网格 -->
-    <g fill="#3b4261">
-      <rect x="556" y="64" width="17" height="17" rx="3.5"/><rect x="578" y="64" width="17" height="17" rx="3.5"/><rect x="600" y="64" width="17" height="17" rx="3.5"/>
-      <rect x="556" y="86" width="17" height="17" rx="3.5"/><rect x="600" y="86" width="17" height="17" rx="3.5"/><rect x="622" y="86" width="17" height="17" rx="3.5"/>
-      <rect x="556" y="108" width="17" height="17" rx="3.5"/><rect x="578" y="108" width="17" height="17" rx="3.5"/>
-      <rect x="622" y="130" width="17" height="17" rx="3.5"/>
-    </g>
-    <!-- 被检索命中的 patch（呼吸高亮） -->
-    <g fill="#7aa2f7">
-      <rect x="622" y="64" width="17" height="17" rx="3.5"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" repeatCount="indefinite"/></rect>
-      <rect x="578" y="86" width="17" height="17" rx="3.5" fill="#bb9af7"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></rect>
-      <rect x="600" y="108" width="17" height="17" rx="3.5" fill="#7dcfff"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" begin="1.1s" repeatCount="indefinite"/></rect>
-      <rect x="556" y="130" width="17" height="17" rx="3.5"><animate attributeName="opacity" values="0.55;1;0.55" dur="2.4s" begin="1.7s" repeatCount="indefinite"/></rect>
-    </g>
-
-    <!-- 文本 token 线条 -->
-    <g fill="#565f89">
-      <rect x="724" y="59" width="86" height="7" rx="3.5"/>
-      <rect x="724" y="76" width="68" height="7" rx="3.5"/>
-      <rect x="724" y="93" width="80" height="7" rx="3.5"/>
-      <rect x="724" y="110" width="54" height="7" rx="3.5"/>
-      <rect x="724" y="127" width="76" height="7" rx="3.5"/>
-      <rect x="724" y="144" width="44" height="7" rx="3.5"/>
-    </g>
-
-    <!-- 对齐连线 -->
-    <g fill="none" stroke-width="1.4" stroke-opacity="0.55">
-      <path d="M639 72.5 C679 72.5 684 79.5 724 79.5" stroke="#7aa2f7"/>
-      <path d="M617 94.5 C661 94.5 680 113.5 724 113.5" stroke="#bb9af7"/>
-      <path d="M639 116.5 C679 116.5 684 96.5 724 96.5" stroke="#7dcfff"/>
-      <path d="M595 138.5 C643 138.5 676 130.5 724 130.5" stroke="#7aa2f7"/>
-    </g>
-
-    <!-- 沿连线流动的光点。路径写成相对位移，光点默认停在各自连线起点：
-         即使动画被 Markdown 渲染器剥离，它们也只是静止的节点，不会堆到画布原点 -->
-    <g>
-      <circle cx="639" cy="72.5" r="3.2" fill="#7aa2f7">
-        <animateMotion dur="3s" begin="-0.3s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1" path="M0 0 C40 0 45 7 85 7"/>
-      </circle>
-      <circle cx="617" cy="94.5" r="3.2" fill="#bb9af7">
-        <animateMotion dur="3s" begin="-1.05s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1" path="M0 0 C44 0 63 19 107 19"/>
-      </circle>
-      <circle cx="639" cy="116.5" r="3.2" fill="#7dcfff">
-        <animateMotion dur="3s" begin="-1.8s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1" path="M0 0 C40 0 45 -20 85 -20"/>
-      </circle>
-      <circle cx="595" cy="138.5" r="3.2" fill="#e0af68">
-        <animateMotion dur="3s" begin="-2.55s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1" path="M0 0 C48 0 81 -8 129 -8"/>
-      </circle>
-    </g>
+    <!-- 角标 -->
+    <rect x="530.0" y="150" width="43.3" height="18" rx="9" fill="#1a1b26" opacity="0.78"/><text x="551.6" y="163" text-anchor="middle" font-size="11" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">Hazy</text>
+    <rect x="748.9" y="150" width="61.1" height="18" rx="9" fill="#1a1b26" opacity="0.78"/><text x="779.4" y="163" text-anchor="middle" font-size="11" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">Dehazed</text>
   </g>
+  <rect x="520.5" y="44.5" width="299" height="127" rx="12" fill="none" stroke="#3b4261"/>
+
+  <!-- 对比滑块 -->
+  <line x1="670" y1="44" x2="670" y2="172" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="670" cy="108.0" r="12" fill="#ffffff">
+    <animate attributeName="r" values="12;13.2;12" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M667 103.0 L662 108.0 L667 113.0 M673 103.0 L678 108.0 L673 113.0" fill="none" stroke="#1f2335" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
