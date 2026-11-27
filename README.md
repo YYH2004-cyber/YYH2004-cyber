@@ -3,19 +3,15 @@
 <!-- 顶部横幅：仓库内的 SVG（assets/banner.svg），右侧是「图像 patch ↔ 文本」的跨模态对齐示意 -->
 <img width="100%" alt="YYH2004-cyber — Multimodal Retrieval · RAG · Agent · Henan Polytechnic University, School of Software" src="./assets/banner.svg">
 
-<!-- 动态打字，英文 / 中文各一行，深色主题和浅色主题各用一套文字颜色。
-     URL 里 %3B 是句子分隔符「;」，句子原文见各行注释 -->
+<!-- 动态打字，英文 / 中文各一行。URL 里 %3B 是句子分隔符「;」，句子原文见各行注释。
+     文字颜色 #3C73E9 / #9656EA 是刻意选的中间色：在深色主题（#0d1117）和浅色主题（#ffffff）背景上
+     对比度都约为 4.3:1。不要改成 <picture> 按系统外观切换颜色——GitHub 页面主题是用户的独立设置，
+     和操作系统的深浅外观经常不一致，切错之后文字会看不清 -->
 <!-- EN: Multimodal Retrieval · RAG · Agent ; CLIP-based cross-modal search ; Local-first LLM applications ; From RAG pipelines to autonomous Agents -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.vercel.app/api?lines=Multimodal%20Retrieval%20%C2%B7%20RAG%20%C2%B7%20Agent%3BCLIP-based%20cross-modal%20search%3BLocal-first%20LLM%20applications%3BFrom%20RAG%20pipelines%20to%20autonomous%20Agents&color=7AA2F7&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
-  <img height="40" alt="Multimodal Retrieval · RAG · Agent" src="https://readme-typing-svg.vercel.app/api?lines=Multimodal%20Retrieval%20%C2%B7%20RAG%20%C2%B7%20Agent%3BCLIP-based%20cross-modal%20search%3BLocal-first%20LLM%20applications%3BFrom%20RAG%20pipelines%20to%20autonomous%20Agents&color=2F6BDB&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
-</picture>
+<img height="40" alt="Multimodal Retrieval · RAG · Agent" src="https://readme-typing-svg.vercel.app/api?lines=Multimodal%20Retrieval%20%C2%B7%20RAG%20%C2%B7%20Agent%3BCLIP-based%20cross-modal%20search%3BLocal-first%20LLM%20applications%3BFrom%20RAG%20pipelines%20to%20autonomous%20Agents&color=3C73E9&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
 
 <!-- ZH: 遥感图像 ↔ 文本跨模态检索 ; 完全离线的本地 RAG 问答助手 ; 从 RAG 流水线到自主决策的 Agent ; 多模态检索 · RAG · Agent -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.vercel.app/api?lines=%E9%81%A5%E6%84%9F%E5%9B%BE%E5%83%8F%20%E2%86%94%20%E6%96%87%E6%9C%AC%E8%B7%A8%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%3B%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E7%9A%84%E6%9C%AC%E5%9C%B0%20RAG%20%E9%97%AE%E7%AD%94%E5%8A%A9%E6%89%8B%3B%E4%BB%8E%20RAG%20%E6%B5%81%E6%B0%B4%E7%BA%BF%E5%88%B0%E8%87%AA%E4%B8%BB%E5%86%B3%E7%AD%96%E7%9A%84%20Agent%3B%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%20%C2%B7%20RAG%20%C2%B7%20Agent&color=BB9AF7&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
-  <img height="40" alt="多模态检索 · RAG · Agent" src="https://readme-typing-svg.vercel.app/api?lines=%E9%81%A5%E6%84%9F%E5%9B%BE%E5%83%8F%20%E2%86%94%20%E6%96%87%E6%9C%AC%E8%B7%A8%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%3B%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E7%9A%84%E6%9C%AC%E5%9C%B0%20RAG%20%E9%97%AE%E7%AD%94%E5%8A%A9%E6%89%8B%3B%E4%BB%8E%20RAG%20%E6%B5%81%E6%B0%B4%E7%BA%BF%E5%88%B0%E8%87%AA%E4%B8%BB%E5%86%B3%E7%AD%96%E7%9A%84%20Agent%3B%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%20%C2%B7%20RAG%20%C2%B7%20Agent&color=7B4FD0&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
-</picture>
+<img height="40" alt="多模态检索 · RAG · Agent" src="https://readme-typing-svg.vercel.app/api?lines=%E9%81%A5%E6%84%9F%E5%9B%BE%E5%83%8F%20%E2%86%94%20%E6%96%87%E6%9C%AC%E8%B7%A8%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%3B%E5%AE%8C%E5%85%A8%E7%A6%BB%E7%BA%BF%E7%9A%84%E6%9C%AC%E5%9C%B0%20RAG%20%E9%97%AE%E7%AD%94%E5%8A%A9%E6%89%8B%3B%E4%BB%8E%20RAG%20%E6%B5%81%E6%B0%B4%E7%BA%BF%E5%88%B0%E8%87%AA%E4%B8%BB%E5%86%B3%E7%AD%96%E7%9A%84%20Agent%3B%E5%A4%9A%E6%A8%A1%E6%80%81%E6%A3%80%E7%B4%A2%20%C2%B7%20RAG%20%C2%B7%20Agent&color=9656EA&center=true&vCenter=true&width=560&height=40&size=22&duration=2600&pause=900">
 
 </div>
 
