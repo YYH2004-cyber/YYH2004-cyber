@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 180" width="448" height="180" role="img">
+  <title>查看全部仓库 · All repositories</title>
+  <g transform="translate(4 5)">
+  <rect x="0.5" y="0.5" width="439" height="169" rx="14" fill="#1a1b26" stroke="#3b4261" stroke-dasharray="7 6"/>
+
+  <!-- 居中：箭头图标 + 两行文字 -->
+  <circle cx="220.0" cy="60" r="21" fill="#2f334d"/>
+  <g transform="translate(208.0,48)">
+<g fill="none" stroke="#e0af68" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 12 H20"/>
+  <path d="M14 6 L20 12 L14 18"/>
+</g>
+</g>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
+    <text x="220.0" y="112" font-size="17" font-weight="700" fill="#c0caf5">查看全部仓库</text>
+    <text x="220.0" y="134" font-size="12" fill="#e0af68" letter-spacing="0.4">All repositories</text>
+  </g>
+  </g>
+</svg>

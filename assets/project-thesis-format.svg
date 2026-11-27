@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 180" width="448" height="180" role="img">
+  <title>software-thesis-format — 按学院模板起草、审阅、修正本科毕业论文的 Codex 技能</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2130"/>
+      <stop offset="1" stop-color="#24283b"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 5)">
+  <rect x="0.5" y="0.5" width="439" height="169" rx="14" fill="url(#bg)" stroke="#3b4261"/>
+
+  <!-- 图标 -->
+  <circle cx="47" cy="50" r="21" fill="#2f334d"/>
+  <g transform="translate(35,38)">
+<g fill="none" stroke="#7dcfff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 3 H14 L19 8 V21 H6 Z"/>
+  <path d="M14 3 V8 H19"/>
+  <path d="M9 12.5 H16 M9 16.5 H14"/>
+</g>
+</g>
+
+  <!-- 标题 -->
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <text x="80" y="46" font-size="17.5" font-weight="700" fill="#c0caf5">software-thesis-format</text>
+    <text x="80" y="66" font-size="11" fill="#7dcfff" letter-spacing="0.2">毕业论文格式助手 · Codex 技能</text>
+
+    <!-- 描述：中文一行 + 英文一行 -->
+    <text x="22" y="101" font-size="13" fill="#a9b1d6">按学院模板起草、审阅、修正本科毕业论文的内容与格式</text>
+    <text x="22" y="121" font-size="12" fill="#8f9bd1">A Codex skill that drafts, reviews and reformats theses</text>
+
+    <!-- 技术标签 -->
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <rect x="22.0" y="138" width="75.9" height="20" rx="6" fill="#2f334d"/>
+    <text x="59.9" y="152.2" text-anchor="middle" font-size="11" fill="#c0caf5" letter-spacing="0.2">Codex Skill</text>
+    <rect x="103.9" y="138" width="69.7" height="20" rx="6" fill="#2f334d"/>
+    <text x="138.7" y="152.2" text-anchor="middle" font-size="11" fill="#c0caf5" letter-spacing="0.2">Markdown</text>
+    <rect x="179.6" y="138" width="49.8" height="20" rx="6" fill="#2f334d"/>
+    <text x="204.5" y="152.2" text-anchor="middle" font-size="11" fill="#c0caf5" letter-spacing="0.2">YAML</text>
+    </g>
+  </g>
+  </g>
+</svg>
