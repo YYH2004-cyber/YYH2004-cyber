@@ -65,8 +65,10 @@
 
 <div align="center">
 
-<img height="170" alt="YYH2004-cyber 的 GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=YYH2004-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&custom_title=YYH2004-cyber%27s%20GitHub%20Stats">
-<img height="170" alt="连续贡献天数" src="https://streak-stats.demolab.com?user=YYH2004-cyber&theme=tokyonight&hide_border=true">
+<!-- 两张统计卡等高并排。高度定为 160：真实页面里 README 可用宽度约 846px，
+     170 时两卡合计 842px、几乎贴在一起，稍窄的屏幕就会换行 -->
+<img height="160" alt="YYH2004-cyber 的 GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=YYH2004-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&custom_title=YYH2004-cyber%27s%20GitHub%20Stats">
+<img height="160" alt="连续贡献天数" src="https://streak-stats.demolab.com?user=YYH2004-cyber&theme=tokyonight&hide_border=true">
 <br>
 <img height="130" alt="最常用语言" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YYH2004-cyber&layout=compact&theme=tokyonight&hide_border=true">
 
